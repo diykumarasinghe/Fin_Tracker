@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <!-- Apple touch icon: 180x180 with larger padding and bolder design -->
+  <rect width="180" height="180" rx="40" fill="#2563EB"/>
+
+  <!-- Subtle inner glow -->
+  <rect x="20" y="20" width="140" height="140" rx="30" fill="white" opacity="0.04"/>
+
+  <!-- Wallet outer body -->
+  <rect x="30" y="58" width="120" height="78" rx="14" fill="none" stroke="white" stroke-width="9"/>
+
+  <!-- Top fold -->
+  <path d="M30 80 H150" stroke="white" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Coin slot rect -->
+  <rect x="100" y="87" width="36" height="28" rx="14" fill="white" opacity="0.2"/>
+  <!-- Coin circle -->
+  <circle cx="118" cy="101" r="9" fill="white"/>
+  <circle cx="118" cy="101" r="4" fill="#2563EB"/>
+
+  <!-- Left stitching lines -->
+  <line x1="52" y1="84" x2="52" y2="124" stroke="white" stroke-width="5" stroke-linecap="round" opacity="0.3"/>
+</svg>

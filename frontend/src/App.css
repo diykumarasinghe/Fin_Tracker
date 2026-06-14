@@ -1,0 +1,83 @@
+/* Light Theme Custom Scrollbars */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #E2E8F0;
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #CBD5E1;
+}
+
+/* --- PRINT SYSTEM STYLES --- */
+@media print {
+  /* Hide standard navigation nodes */
+  aside,
+  header,
+  button,
+  nav,
+  .print\:hidden {
+    display: none !important;
+  }
+
+  /* Make sure printing containers fill the paper width */
+  body, html {
+    background-color: #FFFFFF !important;
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+
+  .max-w-7xl {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  /* Force tables & containers to stretch */
+  table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+  }
+
+  tr, td, th {
+    border-bottom: 1px solid #E2E8F0 !important;
+    color: #000000 !important;
+  }
+
+  th {
+    font-weight: bold !important;
+    background-color: #F8FAFC !important;
+  }
+
+  h1, h2, h3, h4, span, td, th, p, label {
+    color: #000000 !important;
+    text-shadow: none !important;
+  }
+
+  .text-emerald-500,
+  .text-emerald-600,
+  .text-rose-600,
+  .text-rose-500,
+  .text-amber-500,
+  .text-blue-600 {
+    color: #000000 !important;
+    font-weight: bold !important;
+    background: none !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+}

@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --color-slate-150: #F1F5F9;
+  --color-slate-250: #E2E8F0;
+  --color-slate-350: #CBD5E1;
+  --color-slate-650: #475569;
+  --color-blue-650: #1D4ED8;
+  --color-indigo-650: #4F46E5;
+  --color-emerald-650: #059669;
+  --color-rose-655: #E11D48;
+  --color-rose-650: #E11D48;
+  --color-amber-550: #D97706;
+  --color-amber-650: #D97706;
+  --color-amber-250: #FDE68A;
+  --color-rose-150: #FECDD3;
+  --color-amber-150: #FEF3C7;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #F8FAFC;
+  color: #1E293B;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
